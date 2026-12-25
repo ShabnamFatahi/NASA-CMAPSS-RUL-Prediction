@@ -207,7 +207,7 @@ There are a few limitations to this approach:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ShabnamFatahi/NASA-CMAPSS-RUL-Prediction.git
 cd NASA-CMAPSS-RUL-Prediction
 ```
 
