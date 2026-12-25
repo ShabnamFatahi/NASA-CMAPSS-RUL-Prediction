@@ -38,7 +38,7 @@ NASA-CMAPSS-RUL/
 │   ├── test_FD001.txt
 │   └── RUL_FD001.txt
 │
-├── Nasa.ipynb
+├── NASA-CMAPSS-RUL-Prediction.ipynb
 ├── final_model_bundle.joblib
 ├── final_selected_model_parameters.npz
 ├── fd001_final_test_predictions.csv
@@ -239,7 +239,7 @@ Start JupyterLab:
 jupyter lab
 ```
 
-Open `Nasa.ipynb` and run the cells in order.
+Open `NASA-CMAPSS-RUL-Prediction.ipynb` and run the cells in order.
 
 ## Conclusion
 
